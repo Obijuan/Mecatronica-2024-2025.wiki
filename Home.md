@@ -11,4 +11,4 @@
 * **Negrita**
 
 
-
+![](https://github.com/Obijuan/Mecatronica-2024-2025/blob/main/L3/anim-test.svg)  
